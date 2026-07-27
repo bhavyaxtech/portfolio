@@ -1,0 +1,67 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111F"/>
+      <stop offset="0.52" stop-color="#101827"/>
+      <stop offset="1" stop-color="#17122C"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="172" y1="98" x2="1108" y2="624" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="real" x1="208" y1="178" x2="582" y2="496" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34D399"/>
+      <stop offset="0.48" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="fake" x1="698" y1="178" x2="1072" y2="496" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F97316"/>
+      <stop offset="0.48" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="shadow" x="110" y="70" width="1060" height="590" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="24" stdDeviation="35" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1070" cy="120" r="220" fill="#7C3AED" fill-opacity="0.12"/>
+  <circle cx="190" cy="610" r="230" fill="#0EA5E9" fill-opacity="0.12"/>
+  <g opacity="0.26">
+    <path d="M92 174H1188" stroke="#E5E7EB" stroke-opacity="0.18"/>
+    <path d="M92 274H1188" stroke="#E5E7EB" stroke-opacity="0.12"/>
+    <path d="M92 374H1188" stroke="#E5E7EB" stroke-opacity="0.12"/>
+    <path d="M92 474H1188" stroke="#E5E7EB" stroke-opacity="0.12"/>
+    <path d="M240 72V648" stroke="#E5E7EB" stroke-opacity="0.10"/>
+    <path d="M440 72V648" stroke="#E5E7EB" stroke-opacity="0.10"/>
+    <path d="M640 72V648" stroke="#E5E7EB" stroke-opacity="0.10"/>
+    <path d="M840 72V648" stroke="#E5E7EB" stroke-opacity="0.10"/>
+    <path d="M1040 72V648" stroke="#E5E7EB" stroke-opacity="0.10"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="142" y="92" width="996" height="536" rx="28" fill="#0B1020" fill-opacity="0.86" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <rect x="166" y="116" width="948" height="488" rx="20" fill="url(#scan)" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <rect x="208" y="178" width="374" height="318" rx="18" fill="url(#real)"/>
+    <path d="M208 412L305 319L382 388L457 294L582 420V496H208V412Z" fill="#052E2B" fill-opacity="0.72"/>
+    <circle cx="314" cy="272" r="46" fill="#FEF3C7" fill-opacity="0.9"/>
+    <rect x="698" y="178" width="374" height="318" rx="18" fill="url(#fake)"/>
+    <path d="M698 426L804 318L887 398L962 285L1072 412V496H698V426Z" fill="#2E1065" fill-opacity="0.62"/>
+    <circle cx="875" cy="288" r="50" fill="#FDE68A" fill-opacity="0.72"/>
+    <path d="M640 146V530" stroke="#E5E7EB" stroke-opacity="0.2" stroke-width="2" stroke-dasharray="10 14"/>
+    <rect x="526" y="524" width="228" height="44" rx="22" fill="#020617" fill-opacity="0.7" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <circle cx="558" cy="546" r="8" fill="#22C55E"/>
+    <text x="579" y="552" fill="#E5E7EB" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">CNN confidence scan</text>
+    <rect x="238" y="206" width="88" height="30" rx="15" fill="#052E2B" fill-opacity="0.75"/>
+    <text x="259" y="227" fill="#D1FAE5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800">REAL</text>
+    <rect x="728" y="206" width="88" height="30" rx="15" fill="#3B0764" fill-opacity="0.78"/>
+    <text x="751" y="227" fill="#F5D0FE" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800">FAKE</text>
+    <g opacity="0.78">
+      <path d="M604 240H676" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+      <path d="M604 280H676" stroke="#A78BFA" stroke-width="4" stroke-linecap="round"/>
+      <path d="M604 320H676" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+      <path d="M604 360H676" stroke="#A78BFA" stroke-width="4" stroke-linecap="round"/>
+      <path d="M604 400H676" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="166" y="668" fill="#E5E7EB" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">CIFAKE image detection</text>
+  <text x="166" y="700" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="500">Real vs. AI-generated image classification with explainable CNN predictions</text>
+</svg>
