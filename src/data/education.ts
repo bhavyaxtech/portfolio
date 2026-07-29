@@ -21,7 +21,7 @@ export const education: EducationItem[] = [
     id: "arundhathi",
     institution: "Arundhathi High School, Nagaram, Hyderabad",
     degree: "10th SSC",
-    detail: "GPA: 10 / 10",
+    detail: "CGPA: 10 / 10",
     duration: "2021",
   },
 ];

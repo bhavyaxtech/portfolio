@@ -6,27 +6,40 @@ import { Badge } from "~/components/ui/Badge";
 
 export function ProjectCard({ project }: { project: ProjectItem }) {
   const [expanded, setExpanded] = useState(false);
+  const image = project.image ? (
+    <img
+      src={project.image}
+      alt={`${project.title} preview`}
+      loading="lazy"
+      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+    />
+  ) : (
+    <div className="flex h-full w-full items-center justify-center bg-accent-gradient-soft">
+      <span className="font-display text-2xl font-semibold text-ink-300">
+        {project.title
+          .split(" ")
+          .map((w) => w[0])
+          .slice(0, 2)
+          .join("")}
+      </span>
+    </div>
+  );
 
   return (
     <div className="glass-panel group flex h-full flex-col overflow-hidden rounded-xl2">
       <div className="relative aspect-[16/9] overflow-hidden border-b border-white/[0.06] bg-bg-panel">
-        {project.image ? (
-          <img
-            src={project.image}
-            alt={`${project.title} preview`}
-            loading="lazy"
-            className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-          />
+        {project.id === "cifake" && project.liveUrl ? (
+          <a
+            href={project.liveUrl}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`Open ${project.title} live demo`}
+            className="block h-full w-full"
+          >
+            {image}
+          </a>
         ) : (
-          <div className="flex h-full w-full items-center justify-center bg-accent-gradient-soft">
-            <span className="font-display text-2xl font-semibold text-ink-300">
-              {project.title
-                .split(" ")
-                .map((w) => w[0])
-                .slice(0, 2)
-                .join("")}
-            </span>
-          </div>
+          image
         )}
         {project.status && (
           <div className="absolute left-3 top-3 rounded-full border border-white/10 bg-bg/80 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-ink-300 backdrop-blur">

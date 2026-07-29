@@ -101,10 +101,10 @@ export const projects: ProjectItem[] = [
     title: "CIFAKE — Real vs. AI-Generated Image Detection",
     description:
       "A CNN-based image classifier that distinguishes real photographs from AI-generated images, with Grad-CAM interpretability so predictions can be visually explained.",
-    image: "/images/projects/cifake.svg",
+    image: "/images/projects/cifake-homepage.png",
     stack: ["Python", "TensorFlow", "PyTorch", "CNN", "OpenCV", "Deep Learning"],
     liveUrl: "https://cifake-image-detection-production.up.railway.app",
-    repoUrl: "https://github.com/bhavyaxtech/CIFAKE-Image-Detection",
+    repoUrl: "https://github.com/bhavyaxtech/CIFAKE",
     features: [
       "CNN trained on the CIFAKE dataset to classify real vs. AI-generated images",
       "Grad-CAM interpretability layer that highlights the image regions driving each prediction",
