@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Github, Linkedin } from "lucide-react";
+import { ArrowRight, Download, Github, Linkedin } from "lucide-react";
 import { profile } from "~/data/profile";
 import { Button } from "~/components/ui/Button";
 import { TypingText } from "~/components/ui/TypingText";
@@ -68,6 +68,9 @@ export function Hero() {
             transition={{ duration: 0.65, delay: 0.35 }}
             className="mt-10 flex flex-wrap items-center gap-3"
           >
+            <Button as="a" href="/bhavya-sri-akkenapally-resume.pdf" download icon={<Download className="h-4 w-4" />}>
+              Download résumé
+            </Button>
             <Button as="a" href={profile.social.github} target="_blank" rel="noreferrer" variant="secondary" icon={<Github className="h-4 w-4" />}>
               GitHub
             </Button>

@@ -9,8 +9,7 @@ export function Projects() {
       <div className="container-shell">
         <SectionHeading
           eyebrow="Featured Projects"
-          title="Six projects, one thread: grounded AI."
-          description="Every project here connects retrieval, structured data, or interpretability back to a real, deployed product."
+          title="Voice-first tools, applied AI, and full-stack projects"
         />
 
         <div className="grid gap-6 md:grid-cols-2">

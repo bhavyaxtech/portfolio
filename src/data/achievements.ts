@@ -2,6 +2,12 @@ import { AchievementItem } from "~/types";
 
 export const achievements: AchievementItem[] = [
   {
+    id: "india-runs-on-voice",
+    title: "India Runs on Voice Finalist",
+    description: "Selected as a finalist in the 2026 Scaler × Wispr Flow hackathon.",
+    category: "hackathon",
+  },
+  {
     id: "gssoc-top100",
     title: "Top 100 Global Contributor — GSSoC 2026",
     description:

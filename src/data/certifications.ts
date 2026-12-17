@@ -2,6 +2,12 @@ import { CertificationItem } from "~/types";
 
 export const certifications: CertificationItem[] = [
   {
+    id: "servicenow-csa",
+    title: "Certified System Administrator (CSA)",
+    issuer: "ServiceNow",
+    description: "Earned June 2026.",
+  },
+  {
     id: "salesforce",
     title: "Agentblazer Champion",
     issuer: "Salesforce Trailhead",

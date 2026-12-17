@@ -2,6 +2,26 @@ import { ProjectItem } from "~/types";
 
 export const projects: ProjectItem[] = [
   {
+    id: "piecesaathi",
+    title: "PieceSaathi",
+    description:
+      "An offline, voice-first work register for piece-rate workers to record assignments, handovers, deductions, and payments in Hindi or Telugu.",
+    image: "/images/projects/piecesaathi.png",
+    stack: ["Python", "FastAPI", "React", "TypeScript", "SQLite", "Docker"],
+    liveUrl: "https://piecesaathi.3-106-106-28.sslip.io/",
+    repoUrl: "https://github.com/bhavyaxtech/PieceSaathi",
+    features: [
+      "Workers can speak a work entry and hear it read back before confirming it.",
+      "An append-only SQLite history records corrections and preserves earlier entries.",
+    ],
+    challenges: [
+      "Handling stale and duplicate confirmations so an accidental repeat does not create a second entry.",
+    ],
+    results: [
+      "Extended the voice ledger into a work register that tracks payments and outstanding balances.",
+    ],
+  },
+  {
     id: "intelli-credit",
     title: "Intelli Credit",
     description:
